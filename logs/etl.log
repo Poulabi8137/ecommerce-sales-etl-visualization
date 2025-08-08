@@ -1,0 +1,12 @@
+2025-08-08 15:28:21,704 - INFO - Raw Data Shape: (4, 4)
+2025-08-08 15:28:21,709 - INFO - Raw Data Nulls: {'order_id': 0, 'customer_id': 0, 'order_date': 0, 'amount': 1}
+2025-08-08 15:28:21,712 - INFO - Raw Data Dtypes: {'order_id': dtype('int64'), 'customer_id': dtype('int64'), 'order_date': dtype('O'), 'amount': dtype('float64')}
+2025-08-08 15:28:21,777 - INFO - Cleaned Data Shape: (2, 5)
+2025-08-08 15:28:21,781 - INFO - Cleaned Data Nulls: {'order_id': 0, 'customer_id': 0, 'order_date': 0, 'amount': 0, 'revenue': 0}
+2025-08-08 15:28:21,782 - INFO - Cleaned Data Dtypes: {'order_id': dtype('int64'), 'customer_id': dtype('int64'), 'order_date': dtype('<M8[ns]'), 'amount': dtype('float64'), 'revenue': dtype('float64')}
+2025-08-08 15:46:23,288 - INFO - Raw Data Shape: (4, 4)
+2025-08-08 15:46:23,290 - INFO - Raw Data Nulls: {'order_id': 0, 'customer_id': 0, 'order_date': 0, 'amount': 1}
+2025-08-08 15:46:23,290 - INFO - Raw Data Dtypes: {'order_id': dtype('int64'), 'customer_id': dtype('int64'), 'order_date': dtype('O'), 'amount': dtype('float64')}
+2025-08-08 15:46:23,321 - INFO - Cleaned Data Shape: (2, 5)
+2025-08-08 15:46:23,322 - INFO - Cleaned Data Nulls: {'order_id': 0, 'customer_id': 0, 'order_date': 0, 'amount': 0, 'revenue': 0}
+2025-08-08 15:46:23,322 - INFO - Cleaned Data Dtypes: {'order_id': dtype('int64'), 'customer_id': dtype('int64'), 'order_date': dtype('<M8[ns]'), 'amount': dtype('float64'), 'revenue': dtype('float64')}
